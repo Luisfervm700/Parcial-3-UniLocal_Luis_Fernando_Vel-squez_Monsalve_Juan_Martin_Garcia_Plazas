@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Use this to exclude specific elements from cloud backups -->
+        <!-- <exclude domain="file" path="no_backup/"/>-->
+    </cloud-backup>
+    <!--
+    Use this to switch off auto backup of the whole app.
+    <cloud-backup disableIfNoEncryptionCapabilities="true">
+        <exclude domain="root"/>
+        <exclude domain="file"/>
+        <exclude domain="database"/>
+        <exclude domain="sharedpref"/>
+        <exclude domain="external"/>
+    </cloud-backup>
+    -->
+</data-extraction-rules>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary colors -->
+    <color name="primary">#030213</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#E9EBEF</color>
+    <color name="on_primary_container">#030213</color>
+    
+    <!-- Secondary colors -->
+    <color name="secondary">#E9EBEF</color>
+    <color name="on_secondary">#030213</color>
+    <color name="secondary_container">#F3F3F5</color>
+    <color name="on_secondary_container">#030213</color>
+    
+    <!-- Tertiary colors -->
+    <color name="tertiary">#6750A4</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="tertiary_container">#EADDFF</color>
+    <color name="on_tertiary_container">#21005D</color>
+    
+    <!-- Error colors -->
+    <color name="error">#D4183D</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="error_container">#FFDAD6</color>
+    <color name="on_error_container">#410002</color>
+    
+    <!-- Surface colors -->
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#030213</color>
+    <color name="surface_variant">#F3F3F5</color>
+    <color name="on_surface_variant">#717182</color>
+    <color name="surface_inverse">#030213</color>
+    <color name="on_surface_inverse">#FFFFFF</color>
+    <color name="primary_inverse">#E9EBEF</color>
+    
+    <!-- Outline colors -->
+    <color name="outline">#919094</color>
+    <color name="outline_variant">#C4C7C5</color>
+    
+    <!-- Background -->
+    <color name="background">#FFFFFF</color>
+    <color name="on_background">#030213</color>
+</resources>

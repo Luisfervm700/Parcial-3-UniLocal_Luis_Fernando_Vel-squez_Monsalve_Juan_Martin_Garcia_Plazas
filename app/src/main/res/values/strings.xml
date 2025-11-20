@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">uniLocal</string>
+    <string name="title_activity_main">uniLocal</string>
+    <string name="package_name">com.unilocal.app</string>
+    <string name="custom_url_scheme">com.unilocal.app</string>
+</resources>
